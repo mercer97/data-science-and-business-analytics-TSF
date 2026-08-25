@@ -9,5 +9,4 @@ venv/
 *.log
 .pytest_cache/
 .mypy_cache/
-artifacts/*.png
-!artifacts/.gitkeep
+# Keep exported charts in artifacts/ for the portfolio
